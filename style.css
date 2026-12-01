@@ -170,3 +170,9 @@ margin: 10vh;
 .card-btn:hover {
   background-color: #274e2d;
 }
+
+.cardPick {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
