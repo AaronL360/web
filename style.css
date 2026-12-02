@@ -176,3 +176,9 @@ margin: 10vh;
   justify-content: center;
   align-items: center;
 }
+
+.frontpageimage img {
+    object-fit: cover;
+    height: 50%;
+    width:10%;     
+}
