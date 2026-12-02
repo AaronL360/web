@@ -10,6 +10,7 @@ function inject(item) {
   );
 }
 
+/* coupon code */
 document.querySelector("form").addEventListener("submit", function (event) {
   event.preventDefault();
   let x = document.querySelector("#coupon");
