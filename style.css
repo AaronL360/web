@@ -30,6 +30,7 @@ body {
     font-family: ui-sans-serif, system-ui, sans-serif;
     font-size:1.6rem;
     line-height:2;
+    
 }
 
 html, body, *{
@@ -46,9 +47,8 @@ body{
     width: 200vh;
     height: 73vh;
     background-color:#f3f5ff;
-    margin: 2.5rem 5rem;
+    margin: 10vh;
     text-align: center;
-    position: relative;
 
     h1 {
     font-size: 14vh;
@@ -68,13 +68,12 @@ body{
     }
 
     bottom: 95px;
-    padding: 3rem;
+    padding: 4vh;
     display: flex;
     justify-content: space-around;
-    border-radius: 25px;
     background-color: #f0f3f8;
-        border-radius: 40px;
-    border: 5px solid #87b3e6;
+        border-radius: 6vh;
+    border: 2vh solid #87b3e6;
 }
 
 .card {
@@ -118,6 +117,7 @@ justify-content: space-around;
     background-color: #305232;
     text-align: center;
     color: #df0000;
+    
 }
 .secondcontainer {
   background-color: #87b3e6;
@@ -137,21 +137,23 @@ justify-content: space-around;
   width: 225vh;
 }
 .checkout{
-    border-radius: 15px;
+    border-radius: 2.5vh;
   h1{
-    font-size: 7rem;
+    font-size: 15vh;
   }
  text-align: center;
  background-color:#f3f5ff;
  color:#0000ff;
- height: 30rem;
- width: 80rem;
+ height: 70vh;
+ width: 190vh;
+ 
 }
 .coupon {
-
+margin: 10vh;
     display: flex;
   justify-content: center;
   align-items: center;
+  
 }
 .card-btn {
   box-shadow: #284970;
@@ -171,4 +173,29 @@ justify-content: space-around;
   background-color: #274e2d;
 }
 
+<<<<<<< HEAD
 
+=======
+.cardPick {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.frontpageimage img {
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  color: white;
+  background-image:
+    linear-gradient(rgba(8, 84, 130, 0.8), rgba(4, 70, 115, 0.8)),
+    url("https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+    height: 100%;
+    width:100%;     
+}
+>>>>>>> 67890d5bc0c91ad01762ba8c0e12238325e5b963
