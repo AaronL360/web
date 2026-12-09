@@ -173,29 +173,3 @@ margin: 10vh;
   background-color: #274e2d;
 }
 
-<<<<<<< HEAD
-
-=======
-.cardPick {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.frontpageimage img {
-    display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  height: 100vh;
-  color: white;
-  background-image:
-    linear-gradient(rgba(8, 84, 130, 0.8), rgba(4, 70, 115, 0.8)),
-    url("https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa");
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-    height: 100%;
-    width:100%;     
-}
->>>>>>> 67890d5bc0c91ad01762ba8c0e12238325e5b963
