@@ -165,7 +165,10 @@ justify-content: space-around;
   font-weight: 600px;
   cursor: pointer;
   transition: all 0.3s;
+  margin-bottom: 0vh;
 }
 .card-btn:hover {
   background-color: #274e2d;
 }
+
+

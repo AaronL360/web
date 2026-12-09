@@ -159,28 +159,34 @@
 
 <body>
   
-      <div class="secondcontainer">
+<div class="secondcontainer">
 
     <section class="checkout">
-        <form action="">
-      <label for="coupon">Coupon Code</label>
-      <input type="text" name="coupon" id="coupon" />
-      <button type="submit">Submit Code</button>
+
+        <h1 class="redaction-50-regular-italic">CHECKOUT</h1>
+
+        <h2>Your Cart</h2>
+
+        <div id="cart-items"></div>
+
+        <h3>Total: $<span id="total">0.00</span></h3>
+
+        <form id="coupon-form">
+            <label for="coupon">Coupon Code</label>
+            <input type="text" name="coupon" id="coupon">
+            <button type="submit">Submit Code</button>
         </form>
-            <p></p>
 
+        <p id="message"></p>
 
-            <a href="#" class = "btn"></a>
-                <h1 class="redaction-50-regular-italic">CHECKOUT</h1>
-    <h2></h2>
-    <h3></h3>
-    <p>!! CHECKOUT WITH CAUTION !!</p>
-    <h6>THIS WEBSITE MIGHT EXPLODE!!</h6>
-    <button>This button does nothing</button>
-        </div>
+        <button id="checkout-btn">Place Order</button>
+
+        <p>!! CHECKOUT WITH CAUTION !!</p>
+        <h6>THIS WEBSITE MIGHT EXPLODE!!</h6>
+
     </section>
 
-        </div>
+</div>
 
       </body>
     <!-- <div class="card-title"></div>
