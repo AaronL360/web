@@ -1,3 +1,5 @@
+let discount = 0;
+
 function inject(item) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
@@ -11,10 +13,17 @@ function inject(item) {
 }
 
 document.querySelector("form").addEventListener("submit", function (event) {
-  event.preventDefault();
-  let x = document.querySelector("#coupon");
-  console.log(x.value);
-  x.value = "";
+    event.preventDefault();
+    let x = document.querySelector("#coupon");
+    console.log(x.value);
+    if (x.value === "SALE20") {
+        discount = 0.20;
+        displayCart();
+        document.querySelector("#message").textContent = "20% discount applied!";
+    } else {
+        document.querySelector("#message").textContent = "Invalid coupon code!";
+    }
+    x.value = "";
 });
 
 
@@ -79,7 +88,8 @@ function displayCart() {
 
     });
 
-    totalDisplay.textContent = total.toFixed(2);
+    let finalTotal = total * (1 - discount);
+totalDisplay.textContent = finalTotal.toFixed(2);
 
 }
 
